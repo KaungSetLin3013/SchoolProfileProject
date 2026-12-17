@@ -1,527 +1,589 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" dir="ltr">
 <head>
   <meta charset="utf-8">
-  <title>自己紹介 — Kaung Set Lin</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>自己紹介 | Kaung Set Lin — バックエンド開発者</title>
+  <meta name="description" content="ミャンマー出身、日本語をゼロから学びJLPT N2を取得したバックエンド開発者 Kaung Set Lin の自己紹介ページ。Python、Java、C/C++、TypeScript、SQL、Djangoでの開発経験。">
+  <meta name="keywords" content="Kaung Set Lin, 自己紹介, バックエンド開発者, Python, Django, Java, C++, TypeScript, SQL, Godot, JLPT N2, ミャンマー, 東京, ポートフォリオ">
+  <meta name="author" content="Kaung Set Lin">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#140c07">
+  <meta name="color-scheme" content="dark">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="generator" content="Hand-coded HTML/CSS">
+  <link rel="canonical" href="https://kaungsetlin3013.github.io/SchoolProfileProject/myself.html">
+  <link rel="alternate" hreflang="ja" href="https://kaungsetlin3013.github.io/SchoolProfileProject/myself.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%230e0e0e'/%3E%3Ctext x='50' y='66' font-size='52' text-anchor='middle' fill='%23c9a84c' font-family='Georgia,serif'%3EKL%3C/text%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="ProfilePic.jpg">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Kaung Set Lin">
+  <meta property="og:title" content="自己紹介 | Kaung Set Lin">
+  <meta property="og:description" content="ミャンマー出身のバックエンド開発者。日本語JLPT N2。Python / Java / C++ / TypeScript / Django。">
+  <meta property="og:url" content="https://kaungsetlin3013.github.io/SchoolProfileProject/myself.html">
+  <meta property="og:image" content="https://kaungsetlin3013.github.io/SchoolProfileProject/ProfilePic.jpg">
+  <meta property="og:image:alt" content="Kaung Set Lin のプロフィール写真">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="profile:first_name" content="Kaung Set">
+  <meta property="profile:last_name" content="Lin">
+  <meta property="profile:username" content="KaungSetLin3013">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="自己紹介 | Kaung Set Lin">
+  <meta name="twitter:description" content="ミャンマー出身のバックエンド開発者。日本語JLPT N2。">
+  <meta name="twitter:image" content="https://kaungsetlin3013.github.io/SchoolProfileProject/ProfilePic.jpg">
+  <meta name="twitter:image:alt" content="Kaung Set Lin のプロフィール写真">
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "name": "自己紹介 | Kaung Set Lin",
+    "url": "https://kaungsetlin3013.github.io/SchoolProfileProject/myself.html",
+    "inLanguage": "ja",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Kaung Set Lin",
+      "jobTitle": "バックエンド開発者",
+      "image": "https://kaungsetlin3013.github.io/SchoolProfileProject/ProfilePic.jpg",
+      "nationality": "Myanmar",
+      "homeLocation": { "@type": "Place", "name": "Tokyo, Japan" },
+      "knowsLanguage": ["my", "ja", "en"],
+      "knowsAbout": ["Python", "Django", "Java", "C++", "JavaScript", "TypeScript", "SQL", "HTML", "CSS", "Godot"],
+      "hasCredential": { "@type": "EducationalOccupationalCredential", "name": "JLPT N2", "credentialCategory": "Language proficiency" },
+      "sameAs": ["https://github.com/KaungSetLin3013", "https://kaungsetlin3013.github.io/portfolio/"]
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Noto+Sans+JP:wght@300;400;700&family=Space+Mono&display=swap" rel="stylesheet">
+
   <style>
     :root {
-      --gold: #c9a84c;
-      --gold-light: #e8c97a;
-      --dark: #0e0e0e;
-      --dark2: #161616;
-      --dark3: #1e1e1e;
-      --text: #e8e0d0;
-      --muted: #8a8070;
-      --accent: #c9a84c;
+      --gold: #ff7a1a;
+      --ac: 255,122,26;
+      --gold-light: #ffa55c;
+      --dark: #140c07;
+      --dark2: #1d130c;
+      --dark3: #281a10;
+      --text: #f3e6d8;
+      --muted: #b6a08a;
+      --line: rgba(var(--ac),0.2);
+      --s1: 8px; --s2: 16px; --s3: 24px;
+      --serif: 'Cormorant Garamond', 'Hiragino Mincho ProN', Georgia, serif;
+      --sans: 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', system-ui, sans-serif;
+      --mono: 'Space Mono', ui-monospace, Menlo, monospace;
     }
-
     * { margin: 0; padding: 0; box-sizing: border-box; }
-
+    html { scroll-behavior: smooth; }
     body {
-      background: var(--dark);
-      color: var(--text);
-      font-family: 'Noto Sans JP', sans-serif;
-      font-weight: 300;
-      min-height: 100vh;
-      overflow-x: hidden;
+      background: var(--dark); color: var(--text);
+      font-family: var(--sans); font-weight: 300; line-height: 1.7;
+      min-height: 100vh; overflow-x: hidden;
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: env(safe-area-inset-bottom, 0px);
     }
-
-    /* Animated background */
     body::before {
-      content: '';
-      position: fixed;
-      inset: 0;
+      content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 0;
       background:
-        radial-gradient(ellipse at 20% 20%, rgba(201,168,76,0.07) 0%, transparent 50%),
-        radial-gradient(ellipse at 80% 80%, rgba(201,168,76,0.05) 0%, transparent 50%);
-      pointer-events: none;
-      z-index: 0;
+        radial-gradient(ellipse at 20% 20%, rgba(var(--ac),0.07), transparent 50%),
+        radial-gradient(ellipse at 80% 80%, rgba(var(--ac),0.05), transparent 50%),
+        linear-gradient(rgba(var(--ac),0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(var(--ac),0.03) 1px, transparent 1px);
+      background-size: auto, auto, 40px 40px, 40px 40px;
     }
+    a:focus-visible, .btn:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 3px; }
 
-    /* Grid texture */
-    body::after {
-      content: '';
-      position: fixed;
-      inset: 0;
-      background-image:
-        linear-gradient(rgba(201,168,76,0.03) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(201,168,76,0.03) 1px, transparent 1px);
-      background-size: 40px 40px;
-      pointer-events: none;
-      z-index: 0;
+    .skip {
+      position: absolute; left: var(--s2); top: -60px; z-index: 10000;
+      background: var(--gold); color: var(--dark); padding: 12px 20px; font-weight: 700; text-decoration: none;
     }
+    .skip:focus { top: var(--s2); }
 
-    .container {
-      position: relative;
-      z-index: 1;
-      max-width: 860px;
-      margin: 0 auto;
-      padding: 60px 30px 100px;
+    .back {
+      position: fixed; top: calc(var(--s2) + env(safe-area-inset-top, 0px)); left: var(--s2); z-index: 9999;
+      display: inline-flex; align-items: center; min-height: 48px; padding: 0 var(--s3);
+      background: rgba(22,22,22,0.9); color: var(--text); border: 1px solid var(--line); border-radius: 999px;
+      font-size: 15px; font-weight: 700; text-decoration: none; backdrop-filter: blur(6px);
+      transition: transform .2s, border-color .2s;
     }
+    .back:hover { border-color: var(--gold); transform: translateX(-2px); }
 
-    /* ── HEADER ── */
+    .container { position: relative; z-index: 1; max-width: 860px; margin: 0 auto; padding: 96px 30px 150px; }
+
+    /* Header */
     .header {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      align-items: end;
-      gap: 40px;
-      margin-bottom: 80px;
-      padding-bottom: 40px;
-      border-bottom: 1px solid rgba(201,168,76,0.2);
-      animation: fadeUp 0.8s ease both;
+      display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 40px;
+      margin-bottom: 64px; padding-bottom: 40px; border-bottom: 1px solid var(--line);
     }
-
-    .header-label {
-      font-family: 'Space Mono', monospace;
-      font-size: 11px;
-      letter-spacing: 0.25em;
-      color: var(--gold);
-      text-transform: uppercase;
-      margin-bottom: 14px;
+    .eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .25em; color: var(--gold); margin-bottom: 14px; }
+    h1 { font-family: var(--serif); font-size: clamp(52px, 8vw, 88px); font-weight: 300; line-height: .95; letter-spacing: -.02em; }
+    h1 span { color: var(--gold); }
+    .tagline { margin-top: var(--s3); font-size: 17px; color: var(--muted); max-width: 34em; }
+    .tagline strong { color: var(--text); font-weight: 400; }
+    .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: var(--s3); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 var(--s3);
+      font: 600 17px var(--sans); text-decoration: none; border: 1px solid var(--gold);
+      transition: transform .15s, background .15s, color .15s;
     }
+    .btn.primary { background: var(--gold); color: var(--dark); }
+    .btn.primary:hover { background: var(--gold-light); }
+    .btn.ghost { color: var(--gold-light); }
+    .btn.ghost:hover { background: rgba(var(--ac),.12); }
+    .btn:active { transform: scale(.97); }
 
-    .header h1 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(52px, 8vw, 88px);
-      font-weight: 300;
-      line-height: 0.9;
-      letter-spacing: -0.02em;
-      color: var(--text);
-    }
-
-    .header h1 span {
-      color: var(--gold);
-    }
-
-    .header-right {
-      text-align: right;
-    }
-
-    .profile-img-wrap {
-      position: relative;
-      display: inline-block;
-    }
-
-    .profile-img-wrap::before {
-      content: '';
-      position: absolute;
-      inset: -6px;
-      border: 1px solid var(--gold);
-      opacity: 0.4;
-      transform: rotate(3deg);
-    }
-
-    .profile-img-wrap::after {
-      content: '';
-      position: absolute;
-      inset: -12px;
-      border: 1px solid var(--gold);
-      opacity: 0.15;
-      transform: rotate(-2deg);
-    }
-
-    .profile-img {
-      width: 140px;
-      height: 140px;
-      object-fit: cover;
-      display: block;
-      filter: grayscale(20%) contrast(1.05);
-    }
-
-    /* Fallback avatar */
+    .photo { position: relative; display: inline-block; }
+    .photo::before, .photo::after { content: ''; position: absolute; border: 1px solid var(--gold); }
+    .photo::before { inset: -6px; opacity: .4; transform: rotate(3deg); }
+    .photo::after { inset: -12px; opacity: .15; transform: rotate(-2deg); }
+    .photo img { position: relative; width: 140px; height: 140px; object-fit: cover; display: block; filter: grayscale(20%) contrast(1.05); background: var(--dark3); }
     .avatar-fallback {
-      width: 140px;
-      height: 140px;
-      background: var(--dark3);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 56px;
-      color: var(--gold);
-      letter-spacing: -2px;
+      position: relative; width: 140px; height: 140px; background: var(--dark3);
+      display: none; align-items: center; justify-content: center;
+      font-family: var(--serif); font-size: 56px; color: var(--gold);
     }
 
-    /* ── SECTION ── */
-    .section {
-      margin-bottom: 60px;
-      animation: fadeUp 0.8s ease both;
-    }
+    /* Sections */
+    .section { margin-bottom: 64px; }
+    .section-header { display: flex; align-items: center; gap: var(--s2); margin-bottom: 28px; }
+    .section-num { font-family: var(--mono); font-size: 12px; color: var(--gold); }
+    .section-title { font-family: var(--serif); font-size: 28px; font-weight: 400; letter-spacing: .05em; }
+    .section-line { flex: 1; height: 1px; background: linear-gradient(to right, rgba(var(--ac),.3), transparent); }
 
-    .section:nth-child(2) { animation-delay: 0.1s; }
-    .section:nth-child(3) { animation-delay: 0.2s; }
-    .section:nth-child(4) { animation-delay: 0.3s; }
-    .section:nth-child(5) { animation-delay: 0.4s; }
-    .section:nth-child(6) { animation-delay: 0.5s; }
-
-    .section-header {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      margin-bottom: 28px;
-    }
-
-    .section-num {
-      font-family: 'Space Mono', monospace;
-      font-size: 10px;
-      color: var(--gold);
-      opacity: 0.7;
-    }
-
-    .section-title {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 28px;
-      font-weight: 400;
-      letter-spacing: 0.05em;
-      color: var(--text);
-    }
-
-    .section-line {
-      flex: 1;
-      height: 1px;
-      background: linear-gradient(to right, rgba(201,168,76,0.3), transparent);
-    }
-
-    /* ── INFO GRID ── */
     .info-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 1px;
-      background: rgba(201,168,76,0.1);
-      border: 1px solid rgba(201,168,76,0.15);
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1px;
+      background: rgba(var(--ac),.1); border: 1px solid rgba(var(--ac),.15);
     }
+    .info-cell { background: var(--dark2); padding: 22px 24px; transition: background .2s; }
+    .info-cell:hover { background: var(--dark3); }
+    .info-label { font-family: var(--mono); font-size: 11px; letter-spacing: .15em; color: var(--gold); margin-bottom: 8px; }
+    .info-value { font-size: 16px; font-weight: 400; }
+    .info-value a { color: var(--gold-light); text-decoration: none; border-bottom: 1px solid rgba(var(--ac),.4); transition: border-color .2s; }
+    .info-value a:hover { border-color: var(--gold-light); }
 
-    .info-cell {
-      background: var(--dark2);
-      padding: 22px 24px;
-      transition: background 0.2s;
+    .skill-table { width: 100%; border-collapse: collapse; }
+    .skill-table th, .skill-table td { padding: 14px 20px; text-align: left; border-bottom: 1px solid rgba(var(--ac),.1); }
+    .skill-table th { font-family: var(--mono); font-size: 11px; letter-spacing: .15em; color: var(--gold); background: rgba(var(--ac),.04); font-weight: 400; }
+    .skill-table td { font-size: 15px; }
+    .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); margin-right: 8px; }
+
+    .tags { display: flex; flex-wrap: wrap; gap: 12px; margin-top: var(--s3); list-style: none; }
+    .tags li {
+      padding: 12px 20px; border: 1px solid var(--line); background: var(--dark2); font-size: 15px;
+      transition: border-color .2s, background .2s, transform .2s;
     }
+    .tags li:hover { border-color: var(--gold); background: var(--dark3); transform: translateY(-2px); }
+    .tags .lead { border-color: var(--gold); color: var(--gold-light); font-weight: 400; }
+    .sub { font-family: var(--mono); font-size: 11px; letter-spacing: .15em; color: var(--muted); margin-top: var(--s3); }
 
-    .info-cell:hover {
-      background: var(--dark3);
-    }
-
-    .info-label {
-      font-family: 'Space Mono', monospace;
-      font-size: 10px;
-      letter-spacing: 0.15em;
-      color: var(--gold);
-      opacity: 0.7;
-      margin-bottom: 8px;
-      text-transform: uppercase;
-    }
-
-    .info-value {
-      font-size: 15px;
-      color: var(--text);
-      font-weight: 400;
-    }
-
-    .info-value a {
-      color: var(--gold-light);
-      text-decoration: none;
-      border-bottom: 1px solid rgba(201,168,76,0.3);
-      transition: border-color 0.2s, color 0.2s;
-    }
-
-    .info-value a:hover {
-      color: var(--gold);
-      border-color: var(--gold);
-    }
-
-    /* ── BADGE ROW ── */
-    .badge-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 12px 20px;
-      border: 1px solid rgba(201,168,76,0.2);
-      background: var(--dark2);
-      font-size: 14px;
-      transition: border-color 0.2s, background 0.2s;
-      cursor: default;
-    }
-
-    .badge:hover {
-      border-color: var(--gold);
-      background: var(--dark3);
-    }
-
-    .badge-icon {
-      font-size: 18px;
-    }
-
-    /* ── SKILL TABLE ── */
-    .skill-table {
-      width: 100%;
-      border-collapse: collapse;
-    }
-
-    .skill-table th,
-    .skill-table td {
-      padding: 14px 20px;
-      text-align: left;
-      border-bottom: 1px solid rgba(201,168,76,0.08);
-    }
-
-    .skill-table th {
-      font-family: 'Space Mono', monospace;
-      font-size: 10px;
-      letter-spacing: 0.15em;
-      color: var(--gold);
-      opacity: 0.7;
-      text-transform: uppercase;
-      background: rgba(201,168,76,0.04);
-    }
-
-    .skill-table td {
-      font-size: 14px;
-      color: var(--text);
-    }
-
-    .skill-table tr:hover td {
-      background: rgba(201,168,76,0.03);
-    }
-
-    .dot {
-      display: inline-block;
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--gold);
-      margin-right: 6px;
-    }
-
-    /* ── DREAM BLOCK ── */
-    .dream-block {
-      position: relative;
-      padding: 36px 40px;
-      border-left: 2px solid var(--gold);
-      background: var(--dark2);
-      overflow: hidden;
-    }
-
+    .dream-block { position: relative; padding: 36px 40px; border-left: 2px solid var(--gold); background: var(--dark2); overflow: hidden; }
     .dream-block::before {
-      content: '夢';
-      position: absolute;
-      right: 30px;
-      top: 50%;
-      transform: translateY(-50%);
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 120px;
-      color: rgba(201,168,76,0.05);
-      line-height: 1;
+      content: '夢'; position: absolute; right: 30px; top: 50%; transform: translateY(-50%);
+      font-family: var(--serif); font-size: 120px; color: rgba(var(--ac),.06); line-height: 1;
+    }
+    .dream-block p { position: relative; font-family: var(--serif); font-size: 26px; letter-spacing: .05em; line-height: 1.5; }
+
+    .note-block { padding: 28px 32px; border: 1px solid rgba(var(--ac),.15); background: var(--dark2); font-size: 16px; line-height: 1.9; color: var(--muted); }
+    .note-block strong { color: var(--text); font-weight: 400; }
+
+    .footer { margin-top: 80px; padding-top: 30px; border-top: 1px solid rgba(var(--ac),.12); display: flex; justify-content: space-between; align-items: center; gap: var(--s2); }
+    .footer-name { font-family: var(--serif); font-size: 20px; color: var(--gold); }
+    .footer a { display: inline-flex; align-items: center; min-height: 48px; font-family: var(--mono); font-size: 12px; letter-spacing: .1em; color: var(--gold); text-decoration: none; }
+    .footer a:hover { color: var(--gold-light); }
+
+    /* Motion: transform + opacity only */
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+    .header, .section { animation: fadeUp .6s ease both; }
+    .section:nth-of-type(1) { animation-delay: .1s; } .section:nth-of-type(2) { animation-delay: .2s; }
+    .section:nth-of-type(3) { animation-delay: .3s; } .section:nth-of-type(4) { animation-delay: .4s; }
+    .section:nth-of-type(5) { animation-delay: .5s; } .section:nth-of-type(6) { animation-delay: .5s; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
     }
 
-    .dream-block p {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 26px;
-      font-weight: 300;
-      letter-spacing: 0.05em;
-      line-height: 1.5;
-    }
 
-    /* ── NOTE BLOCK ── */
-    .note-block {
-      padding: 28px 32px;
-      border: 1px solid rgba(201,168,76,0.15);
-      background: var(--dark2);
-      font-size: 15px;
-      line-height: 1.8;
-      color: var(--muted);
-      font-style: italic;
-    }
+    /* ===== Round + motion upgrade ===== */
+    :root { --r1: 16px; --r2: 28px; --r3: 40px; }
+    .btn { border-radius: 999px; }
+    .skip { border-radius: 999px; }
+    .photo img, .avatar-fallback { border-radius: 50%; }
+    .photo::before, .photo::after { border-radius: 50%; }
+    .photo { animation: float 6s ease-in-out infinite; }
+    .photo::before { animation: sway 8s ease-in-out infinite; }
+    .photo::after { animation: sway 11s ease-in-out infinite reverse; }
+    @keyframes float { 50% { transform: translateY(-10px); } }
+    @keyframes sway { 0%,100% { transform: rotate(3deg); } 50% { transform: rotate(-4deg) scale(1.03); } }
 
-    /* ── FOOTER ── */
-    .footer {
-      margin-top: 80px;
-      padding-top: 30px;
-      border-top: 1px solid rgba(201,168,76,0.1);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      animation: fadeUp 0.8s 0.6s ease both;
-    }
+    .info-grid { gap: 12px; background: none; border: 0; }
+    .info-cell { border: 1px solid rgba(var(--ac),.18); border-radius: var(--r2); transition: transform .25s, background .25s, border-color .25s; }
+    .info-cell:hover { transform: translateY(-6px) scale(1.02); border-color: var(--gold); }
+    .skill-table { border-collapse: separate; border-spacing: 0; border: 1px solid rgba(var(--ac),.18); border-radius: var(--r2); overflow: hidden; background: var(--dark2); }
+    .skill-table tr:last-child td { border-bottom: 0; }
+    .tags li { border-radius: 999px; padding: 12px 24px; }
+    .tags li:hover { transform: translateY(-4px) scale(1.06); }
+    .dream-block { border-left: 0; border: 1px solid var(--gold); border-radius: var(--r3); }
+    .dream-block::before { animation: float 7s ease-in-out infinite; }
+    .note-block { border-radius: var(--r3); }
+    .back { transition: transform .25s, border-color .25s; }
 
-    .footer-name {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 20px;
-      color: var(--gold);
-      opacity: 0.6;
-    }
+    /* Section dividers grow in */
+    .section-line { transform-origin: left; }
+    .dot { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes pulse { 50% { transform: scale(1.5); opacity: .6; } }
 
-    .footer-link a {
-      font-family: 'Space Mono', monospace;
-      font-size: 11px;
-      letter-spacing: 0.1em;
-      color: var(--gold);
-      opacity: 0.5;
-      text-decoration: none;
-      transition: opacity 0.2s;
-    }
 
-    .footer-link a:hover {
-      opacity: 1;
+    /* Scroll reveal (only when JS is on) */
+    .js .section { animation: none; opacity: 0; transform: translateY(32px); transition: opacity .5s ease, transform .5s cubic-bezier(.2,.8,.2,1); }
+    .js .section.in { opacity: 1; transform: none; }
+    .js .section .section-line { transform: scaleX(0); transition: transform .5s .2s ease; }
+    .js .section.in .section-line { transform: scaleX(1); }
+    .js .section.in .tags li, .js .section.in .info-cell, .js .section.in .skill-table tr {
+      animation: pop .45s cubic-bezier(.2,.9,.3,1.3) backwards; animation-delay: calc(var(--i, 0) * 60ms + 150ms);
     }
+    @keyframes pop { from { opacity: 0; transform: translateY(16px) scale(.9); } to { opacity: 1; transform: none; } }
 
-    /* ── ANIMATIONS ── */
-    @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(24px); }
-      to   { opacity: 1; transform: translateY(0); }
+    /* Header entrance */
+    .header > div:first-child > * { animation: fadeUp .6s ease both; }
+    .eyebrow { animation-delay: .05s !important; } h1 { animation-delay: .15s !important; }
+    .tagline { animation-delay: .25s !important; } .cta { animation-delay: .35s !important; }
+
+
+    /* ===== Colour themes v3 (orange / brown) ===== */
+    :root[data-theme="kohaku"] { --gold:#ffb000; --ac:255,176,0;  --gold-light:#ffcf5c; --dark:#130e04; --dark2:#1c1507; --dark3:#271d0b; --text:#f5ecd5; --muted:#b5a688; }
+    :root[data-theme="sabi"]   { --gold:#d2622f; --ac:210,98,47;  --gold-light:#eb8d5e; --dark:#120a07; --dark2:#1a100b; --dark3:#251810; --text:#efe0d4; --muted:#a8928a; }
+    :root[data-theme="cha"]    { --gold:#c98b5a; --ac:201,139,90; --gold-light:#e0b08a; --dark:#0f0b08; --dark2:#17110d; --dark3:#211913; --text:#eee3d8; --muted:#a89888; }
+    :root[data-theme="shu"]    { --gold:#ff4d2e; --ac:255,77,46;  --gold-light:#ff8a70; --dark:#140907; --dark2:#1d0f0b; --dark3:#281611; --text:#f4e2dc; --muted:#b39a92; }
+
+    .themes {
+      position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 9999;
+      display: flex; gap: 2px; padding: 4px 8px; border-radius: 999px;
+      background: rgba(var(--ac),.12); border: 1px solid var(--line); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
     }
+    .themes button { position: relative; width: 48px; height: 48px; border: 0; background: none; cursor: pointer; border-radius: 50%; }
+    .themes button::before { content: ''; position: absolute; inset: 11px; border-radius: 50%; background: var(--sw); transition: transform .25s cubic-bezier(.2,.9,.3,1.4), box-shadow .25s; }
+    .themes button:hover::before { transform: scale(1.2); }
+    .themes button[aria-pressed="true"]::before { transform: scale(1.15); box-shadow: 0 0 0 3px var(--dark), 0 0 0 5px var(--sw); }
+    .themes button:focus-visible { outline: 2px solid var(--gold-light); outline-offset: -2px; }
 
-    /* ── RESPONSIVE ── */
+    /* ===== Effects v2 ===== */
+    /* aurora blobs */
+    .aurora { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+    .aurora i { position: absolute; width: 55vmax; height: 55vmax; border-radius: 50%; background: radial-gradient(circle, rgba(var(--ac),.16), transparent 62%); }
+    .aurora i:nth-child(1) { left: -15vmax; top: -15vmax; animation: a1 22s ease-in-out infinite alternate; }
+    .aurora i:nth-child(2) { right: -20vmax; top: 20vh; opacity: .7; animation: a2 28s ease-in-out infinite alternate; }
+    .aurora i:nth-child(3) { left: 10vw; bottom: -30vmax; opacity: .6; animation: a3 34s ease-in-out infinite alternate; }
+    @keyframes a1 { to { transform: translate(40vw, 30vh) scale(1.2); } }
+    @keyframes a2 { to { transform: translate(-45vw, 35vh) scale(.85); } }
+    @keyframes a3 { to { transform: translate(30vw, -25vh) scale(1.15); } }
+
+    /* custom ring cursor */
+    .ring { position: fixed; left: 0; top: 0; width: 36px; height: 36px; margin: -18px 0 0 -18px; border: 1.5px solid var(--gold); border-radius: 50%; z-index: 10002; pointer-events: none; opacity: 0;
+      transform: translate(var(--x, 0px), var(--y, 0px)) scale(var(--s, 1)); transition: opacity .3s, background .2s; }
+    .ring.on { opacity: .9; }
+    .ring.hot { background: rgba(var(--ac),.18); }
+    @media (hover: none) { .ring { display: none; } }
+
+    /* letter drop for the name */
+    .ch { display: inline-block; animation: drop .7s cubic-bezier(.2,.9,.3,1.4) backwards; animation-delay: calc(var(--i) * 55ms + 150ms); }
+    @keyframes drop { from { transform: translateY(-40px) rotate(-8deg); opacity: 0; } }
+    .eyebrow::after { content: ''; display: inline-block; width: 8px; height: 8px; margin-left: 10px; border-radius: 50%; background: var(--gold); animation: pulse 2s ease-in-out infinite; }
+
+    /* skills marquee */
+    .marquee { margin: -24px 0 56px; padding: 14px 0; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; background: var(--dark2);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+    .marquee .track { display: flex; width: max-content; animation: slide 26s linear infinite; }
+    .marquee:hover .track { animation-play-state: paused; }
+    .marquee span { padding: 0 22px; font-family: var(--mono); font-size: 13px; letter-spacing: .12em; color: var(--gold-light); white-space: nowrap; }
+    .marquee span::after { content: '✦'; margin-left: 44px; color: var(--gold); }
+    @keyframes slide { to { transform: translateX(-50%); } }
+
+    /* card shine sweep */
+    .info-cell { position: relative; overflow: hidden; }
+    .info-cell::after { content: ''; position: absolute; inset: 0; background: linear-gradient(105deg, transparent 35%, rgba(var(--ac),.16) 50%, transparent 65%); transform: translateX(-120%); transition: transform .7s ease; pointer-events: none; }
+    .info-cell:hover::after { transform: translateX(120%); }
+    .tags li { position: relative; overflow: hidden; }
+
+    /* confetti burst on theme change */
+    .bit { position: fixed; width: 9px; height: 9px; margin: -4px 0 0 -4px; border-radius: 50%; background: var(--gold); z-index: 9998; pointer-events: none; animation: burst .8s cubic-bezier(.1,.8,.3,1) forwards; }
+    .bit:nth-child(3n) { background: var(--gold-light); border-radius: 2px; }
+    @keyframes burst { to { transform: translate(var(--dx), var(--dy)) rotate(260deg) scale(.2); opacity: 0; } }
+    .btn { will-change: transform; }
+
+
+    /* ===== Cyberpunk layer ===== */
+    .scan { position: fixed; inset: 0; z-index: 10000; pointer-events: none; background: repeating-linear-gradient(0deg, rgba(0,0,0,.22) 0 1px, transparent 1px 3px); }
+    .scan::after { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 120px; background: linear-gradient(to bottom, transparent, rgba(var(--ac),.07), transparent); animation: sweep 7s linear infinite; }
+    @keyframes sweep { from { transform: translateY(-140px); } to { transform: translateY(100vh); } }
+
+    .floor { position: fixed; left: -30%; right: -30%; bottom: 0; height: 70vh; z-index: 0; pointer-events: none; overflow: hidden; opacity: .35;
+      transform-origin: 50% 100%; transform: perspective(380px) rotateX(64deg);
+      -webkit-mask-image: linear-gradient(to top, #000 10%, transparent 85%); mask-image: linear-gradient(to top, #000 10%, transparent 85%); }
+    .floor i { position: absolute; left: 0; right: 0; top: -64px; bottom: 0; background-size: 64px 64px; animation: flow 1.6s linear infinite;
+      background-image: linear-gradient(rgba(var(--ac),.7) 1px, transparent 1px), linear-gradient(90deg, rgba(var(--ac),.7) 1px, transparent 1px); }
+    @keyframes flow { to { transform: translateY(64px); } }
+
+    h1 span, .section-title { text-shadow: 0 0 18px rgba(var(--ac),.5); }
+    .btn.primary { box-shadow: 0 0 20px rgba(var(--ac),.5); }
+    .info-cell:hover, .tags li:hover { box-shadow: 0 0 24px rgba(var(--ac),.25); }
+    .section-num { animation: flick 4s steps(1) infinite; }
+    @keyframes flick { 0%,92%,96%,100% { opacity: 1; } 94%,98% { opacity: .25; } }
+
+    .eyebrow::after { content: '_'; width: auto; height: auto; margin-left: 4px; border-radius: 0; background: none; color: var(--gold-light); animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+
+    .hud { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: var(--s2); font-family: var(--mono); font-size: 12px; letter-spacing: .12em; color: var(--muted); }
+    .hud b { color: var(--gold-light); font-weight: 400; }
+    .hud .live::before { content: ''; display: inline-block; width: 7px; height: 7px; margin-right: 8px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 8px var(--gold); animation: pulse 1.6s ease-in-out infinite; }
+
+    .ch { animation: drop .7s cubic-bezier(.2,.9,.3,1.4) backwards calc(var(--i) * 55ms + 150ms), gl 6s steps(1) 3s infinite; }
+    @keyframes gl {
+      0%, 91%, 100% { transform: none; }
+      92% { transform: translate(-3px, 1px) skewX(-8deg); text-shadow: 3px 0 #ff2a00, -3px 0 #ffd23f; }
+      94% { transform: translate(4px, -1px); text-shadow: -3px 0 #ff2a00, 3px 0 #ffd23f; }
+      96% { transform: translate(-2px, 0) skewX(6deg); text-shadow: 2px 0 #ffd23f, -2px 0 #ff2a00; }
+      98% { transform: translate(1px, 1px); }
+    }
+    h1:hover .ch { animation: gl .5s steps(1) infinite; }
+
+    .zap .container { animation: zap .45s steps(2) 1; }
+    @keyframes zap { 0% { transform: translateX(-8px); opacity: .7; } 25% { transform: translateX(10px) skewX(3deg); } 50% { transform: translateX(-5px); opacity: .9; } 75% { transform: translateX(3px); } 100% { transform: none; opacity: 1; } }
+    .bit, .bit:nth-child(3n) { border-radius: 0; }
+
     @media (max-width: 600px) {
+      .container { padding: 88px 20px 80px; }
       .header { grid-template-columns: 1fr; }
-      .header-right { display: none; }
-      .footer { flex-direction: column; gap: 12px; text-align: center; }
+      .photo-wrap { display: none; }
+      .dream-block { padding: 28px 24px; }
+      .footer { flex-direction: column; text-align: center; }
+    }
+    @media print {
+      body::before, .back, .skip { display: none; }
+      body { background: #fff; color: #000; }
+      .container { padding: 0; } .section, .header { animation: none; }
     }
   </style>
 </head>
 <body>
-  <a href="https://kaungsetlin3013.github.io/portfolio/" style="position:fixed;top:16px;left:16px;z-index:9999;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;background:rgba(15,23,36,0.85);color:#e6f9ec;font-family:system-ui,-apple-system,sans-serif;font-size:13px;font-weight:600;text-decoration:none;border:1px solid rgba(255,255,255,0.15);border-radius:999px;backdrop-filter:blur(6px);transition:background .2s,transform .2s;" onmouseover="this.style.background='rgba(15,23,36,1)';this.style.transform='translateX(-2px)';" onmouseout="this.style.background='rgba(15,23,36,0.85)';this.style.transform='translateX(0)';">← Portfolio</a>
-  <div class="container">
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="floor" aria-hidden="true"><i></i></div>
+  <div class="scan" aria-hidden="true"></div>
+  <div class="ring" aria-hidden="true"></div>
+  <nav class="themes" aria-label="カラーテーマ">
+    <button type="button" data-theme="daidai" style="--sw:#ff7a1a" aria-label="橙 Daidai" title="橙 Daidai" aria-pressed="true"></button>
+    <button type="button" data-theme="kohaku" style="--sw:#ffb000" aria-label="琥珀 Kohaku" title="琥珀 Kohaku" aria-pressed="false"></button>
+    <button type="button" data-theme="sabi" style="--sw:#d2622f" aria-label="錆 Sabi" title="錆 Sabi" aria-pressed="false"></button>
+    <button type="button" data-theme="cha" style="--sw:#c98b5a" aria-label="茶 Cha" title="茶 Cha" aria-pressed="false"></button>
+    <button type="button" data-theme="shu" style="--sw:#ff4d2e" aria-label="朱 Shu" title="朱 Shu" aria-pressed="false"></button>
+  </nav>
+  <a class="skip" href="#main">本文へスキップ</a>
+  <a class="back" href="https://kaungsetlin3013.github.io/portfolio/" aria-label="ポートフォリオに戻る">← Portfolio</a>
 
-    <!-- HEADER -->
+  <div class="container">
     <header class="header">
       <div>
-        <div class="header-label">自己紹介 / Profile</div>
+        <p class="eyebrow">自己紹介 / PROFILE</p>
         <h1>Kaung<br><span>Set Lin</span></h1>
+        <p class="tagline"><strong>バックエンド開発者。</strong>ミャンマー出身、東京在住。日本語をゼロから学び、JLPT N2まで到達しました。</p>
+        <p class="hud" aria-label="ステータス"><span class="live">STATUS: <b>ONLINE</b></span><span>LOC: <b>TOKYO</b></span><span><b id="clock">--:--:--</b> JST</span></p>
+        <div class="cta">
+          <a class="btn primary" href="https://github.com/KaungSetLin3013" target="_blank" rel="noopener noreferrer">GitHubを見る</a>
+          <a class="btn ghost" href="https://kaungsetlin3013.github.io/portfolio/">ポートフォリオを開く</a>
+        </div>
       </div>
-      <div class="header-right">
-        <div class="profile-img-wrap">
-          <img class="profile-img" src="ProfilePic.jpg" alt="Kaung Set Lin"
+      <div class="photo-wrap">
+        <div class="photo">
+          <img src="ProfilePic.jpg" alt="Kaung Set Lin のプロフィール写真" width="140" height="140" decoding="async"
                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-          <div class="avatar-fallback" style="display:none;">KL</div>
+          <div class="avatar-fallback" role="img" aria-label="Kaung Set Lin のイニシャル">KL</div>
         </div>
       </div>
     </header>
 
-    <!-- BASIC INFO -->
-    <section class="section">
-      <div class="section-header">
-        <span class="section-num">01</span>
-        <h2 class="section-title">基本情報</h2>
-        <div class="section-line"></div>
-      </div>
-      <div class="info-grid">
-        <div class="info-cell">
-          <div class="info-label">出身地</div>
-          <div class="info-value"><a href="mymap.html">🇲🇲 ミャンマー</a></div>
+    <div class="marquee" aria-hidden="true"><div class="track"><span>PYTHON</span><span>DJANGO</span><span>JAVA</span><span>C / C++</span><span>TYPESCRIPT</span><span>SQL</span><span>HTML / CSS</span><span>GODOT</span><span>JLPT N2</span><span>PYTHON</span><span>DJANGO</span><span>JAVA</span><span>C / C++</span><span>TYPESCRIPT</span><span>SQL</span><span>HTML / CSS</span><span>GODOT</span><span>JLPT N2</span></div></div>
+
+    <main id="main">
+      <section class="section" aria-labelledby="t1">
+        <div class="section-header">
+          <span class="section-num" aria-hidden="true">01</span>
+          <h2 class="section-title" id="t1">基本情報</h2>
+          <div class="section-line" aria-hidden="true"></div>
         </div>
-        <div class="info-cell">
-          <div class="info-label">第一言語</div>
-          <div class="info-value">ミャンマー語</div>
+        <div class="info-grid">
+          <div class="info-cell"><div class="info-label">出身地</div><div class="info-value"><a href="mymap.html">🇲🇲 ミャンマー</a></div></div>
+          <div class="info-cell"><div class="info-label">第一言語</div><div class="info-value">ミャンマー語</div></div>
+          <div class="info-cell"><div class="info-label">来日年月日</div><div class="info-value"><time datetime="2002-01">2002年 01月</time></div></div>
+          <div class="info-cell"><div class="info-label">日本語能力</div><div class="info-value">JLPT N2</div></div>
+          <div class="info-cell"><div class="info-label">話せる言語</div><div class="info-value">ミャンマー語・日本語・English</div></div>
+          <div class="info-cell"><div class="info-label">居住地</div><div class="info-value">東京</div></div>
         </div>
-        <div class="info-cell">
-          <div class="info-label">来日年月日</div>
-          <div class="info-value">2002年 01月</div>
+      </section>
+
+      <section class="section" aria-labelledby="t2">
+        <div class="section-header">
+          <span class="section-num" aria-hidden="true">02</span>
+          <h2 class="section-title" id="t2">スキル</h2>
+          <div class="section-line" aria-hidden="true"></div>
         </div>
-        <div class="info-cell">
-          <div class="info-label">日本語能力</div>
-          <div class="info-value">JLPT N2</div>
+        <p class="sub" style="margin-top:0">プログラミング</p>
+        <ul class="tags" style="margin-top:12px" aria-label="プログラミングスキル">
+          <li class="lead">Python</li><li class="lead">Django</li><li>Java</li><li>C / C++</li>
+          <li>JavaScript / TypeScript</li><li>SQL / Database</li><li>HTML / CSS</li><li>Godot</li>
+        </ul>
+        <p class="sub">パソコン環境</p>
+        <table class="skill-table" style="margin-top:12px">
+          <thead><tr><th scope="col">項目</th><th scope="col">詳細</th></tr></thead>
+          <tbody>
+            <tr><td>所有</td><td><span class="dot" aria-hidden="true"></span>所持あり</td></tr>
+            <tr><td>OS</td><td><span class="dot" aria-hidden="true"></span>macOS</td></tr>
+            <tr><td>用途</td><td><span class="dot" aria-hidden="true"></span>Coding</td></tr>
+          </tbody>
+        </table>
+        <p class="sub">オフィスソフト</p>
+        <ul class="tags" style="margin-top:12px" aria-label="オフィスソフト">
+          <li>📊 Excel ✓</li><li>📝 Word ✓</li><li>📐 PowerPoint ✓</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="t3">
+        <div class="section-header">
+          <span class="section-num" aria-hidden="true">03</span>
+          <h2 class="section-title" id="t3">好き・嫌い</h2>
+          <div class="section-line" aria-hidden="true"></div>
         </div>
-      </div>
-    </section>
-
-    <!-- PC SKILLS -->
-    <section class="section">
-      <div class="section-header">
-        <span class="section-num">02</span>
-        <h2 class="section-title">パソコン・スキル</h2>
-        <div class="section-line"></div>
-      </div>
-      <table class="skill-table">
-        <thead>
-          <tr>
-            <th>項目</th>
-            <th>詳細</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>所有</td>
-            <td><span class="dot"></span>所持あり</td>
-          </tr>
-          <tr>
-            <td>OS</td>
-            <td><span class="dot"></span>macOS</td>
-          </tr>
-          <tr>
-            <td>用途</td>
-            <td><span class="dot"></span>Coding</td>
-          </tr>
-        </tbody>
-      </table>
-
-      <br>
-
-      <div class="badge-row">
-        <div class="badge"><span class="badge-icon">📊</span> Excel &nbsp;<span style="color:var(--gold)">✓</span></div>
-        <div class="badge"><span class="badge-icon">📝</span> Word &nbsp;<span style="color:var(--gold)">✓</span></div>
-        <div class="badge"><span class="badge-icon">📐</span> PowerPoint &nbsp;<span style="color:var(--gold)">✓</span></div>
-      </div>
-    </section>
-
-    <!-- LIKES & DISLIKES -->
-    <section class="section">
-      <div class="section-header">
-        <span class="section-num">03</span>
-        <h2 class="section-title">好き・嫌い</h2>
-        <div class="section-line"></div>
-      </div>
-      <div class="info-grid">
-        <div class="info-cell">
-          <div class="info-label">好きなこと</div>
-          <div class="info-value"><a href="mylikes.html">🎮 ゲーム</a></div>
+        <div class="info-grid">
+          <div class="info-cell"><div class="info-label">好きなこと</div><div class="info-value"><a href="mylikes.html">🎮 ゲーム</a></div></div>
+          <div class="info-cell"><div class="info-label">嫌いなこと</div><div class="info-value">📖 漢字</div></div>
         </div>
-        <div class="info-cell">
-          <div class="info-label">嫌いなこと</div>
-          <div class="info-value">📖 漢字</div>
+      </section>
+
+      <section class="section" aria-labelledby="t4">
+        <div class="section-header">
+          <span class="section-num" aria-hidden="true">04</span>
+          <h2 class="section-title" id="t4">わたしのゆめ</h2>
+          <div class="section-line" aria-hidden="true"></div>
         </div>
-      </div>
-    </section>
+        <div class="dream-block"><p>目標：進学</p></div>
+      </section>
 
-    <!-- DREAM -->
-    <section class="section">
-      <div class="section-header">
-        <span class="section-num">04</span>
-        <h2 class="section-title">わたしのゆめ</h2>
-        <div class="section-line"></div>
-      </div>
-      <div class="dream-block">
-        <p>目標：進学</p>
-      </div>
-    </section>
+      <section class="section" aria-labelledby="t5">
+        <div class="section-header">
+          <span class="section-num" aria-hidden="true">05</span>
+          <h2 class="section-title" id="t5">ひとこと</h2>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+        <div class="note-block">
+          日本語を<strong>ゼロから</strong>学び、JLPT N2まで頑張りました。漢字は苦手ですが、ゲームとプログラミングが大好きです。これからも学び続け、<strong>より良いエンジニア</strong>を目指します。よろしくお願いします。
+        </div>
+      </section>
+    </main>
 
-    <!-- NOTE -->
-    <section class="section">
-      <div class="section-header">
-        <span class="section-num">05</span>
-        <h2 class="section-title">ひとこと</h2>
-        <div class="section-line"></div>
-      </div>
-      <div class="note-block">
-        なんでも自由に書いてください
-      </div>
-    </section>
-
-    <!-- FOOTER -->
     <footer class="footer">
       <div class="footer-name">Kaung Set Lin</div>
-      <div class="footer-link">
-        <a href="https://kaungsetlin3013.github.io/SchoolProfileProject/">← Back to Top</a>
-      </div>
+      <a href="https://kaungsetlin3013.github.io/SchoolProfileProject/">← Back to Top</a>
     </footer>
-
   </div>
+  <script>
+    (function () {
+      var root = document.documentElement, calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var metaTheme = document.querySelector('meta[name="theme-color"]');
+      var btns = document.querySelectorAll('.themes button'), names = [];
+      btns.forEach(function (b) { names.push(b.dataset.theme); });
+      function apply(t) {
+        if (t === 'daidai') root.removeAttribute('data-theme'); else root.setAttribute('data-theme', t);
+        btns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.theme === t)); });
+        if (metaTheme) metaTheme.setAttribute('content', getComputedStyle(root).getPropertyValue('--dark').trim());
+      }
+      try { var saved = localStorage.getItem('theme'); if (saved && names.indexOf(saved) > -1) apply(saved); } catch (e) {}
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          apply(b.dataset.theme);
+          try { localStorage.setItem('theme', b.dataset.theme); } catch (err) {}
+          if (calm) return;
+          root.classList.add('zap'); setTimeout(function () { root.classList.remove('zap'); }, 480);
+          var r = b.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+          for (var k = 0; k < 18; k++) {
+            var d = document.createElement('i'), a = Math.random() * Math.PI * 2, m = 60 + Math.random() * 110;
+            d.className = 'bit'; d.style.left = cx + 'px'; d.style.top = cy + 'px';
+            d.style.setProperty('--dx', Math.cos(a) * m + 'px'); d.style.setProperty('--dy', (Math.sin(a) * m - 40) + 'px');
+            document.body.appendChild(d); (function (n) { setTimeout(function () { n.remove(); }, 850); })(d);
+          }
+        });
+      });
+
+      // live Tokyo clock
+      var clk = document.getElementById('clock');
+      function tickClock() { try { clk.textContent = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Tokyo', hour12: false, hour: '2-digit', minute: '2-digit', second: '2-digit' }).format(new Date()); } catch (e) {} }
+      tickClock(); setInterval(tickClock, 1000);
+
+      if (calm) return;
+
+      // name: letters drop in one by one
+      var h1 = document.querySelector('h1'), n = 0;
+      h1.setAttribute('aria-label', 'Kaung Set Lin');
+      (function split(node) {
+        Array.prototype.slice.call(node.childNodes).forEach(function (c) {
+          if (c.nodeType === 3) {
+            var f = document.createDocumentFragment();
+            c.textContent.split('').forEach(function (ch) {
+              var sp = document.createElement('span'); sp.className = 'ch'; sp.setAttribute('aria-hidden', 'true');
+              sp.style.setProperty('--i', n++); sp.textContent = ch === ' ' ? '\u00a0' : ch; f.appendChild(sp);
+            });
+            node.replaceChild(f, c);
+          } else if (c.nodeType === 1 && c.tagName !== 'BR') split(c);
+        });
+      })(h1);
+
+      // ring cursor (eased) + magnetic buttons
+      var ring = document.querySelector('.ring'), tx = 0, ty = 0, x = 0, y = 0, run = false;
+      function loop() { x += (tx - x) * .18; y += (ty - y) * .18; ring.style.setProperty('--x', x + 'px'); ring.style.setProperty('--y', y + 'px');
+        if (Math.abs(tx - x) + Math.abs(ty - y) > .5) requestAnimationFrame(loop); else run = false; }
+      addEventListener('pointermove', function (e) {
+        if (e.pointerType === 'touch') return;
+        ring.classList.add('on'); tx = e.clientX; ty = e.clientY;
+        var hot = !!e.target.closest('a, button'); ring.classList.toggle('hot', hot); ring.style.setProperty('--s', hot ? 1.7 : 1);
+        if (!run) { run = true; requestAnimationFrame(loop); }
+      }, { passive: true });
+      document.querySelectorAll('.btn').forEach(function (b) {
+        b.addEventListener('pointermove', function (e) {
+          if (e.pointerType === 'touch') return;
+          var r = b.getBoundingClientRect();
+          b.style.transform = 'translate(' + ((e.clientX - r.left - r.width / 2) * .22) + 'px,' + ((e.clientY - r.top - r.height / 2) * .3) + 'px)';
+        });
+        b.addEventListener('pointerleave', function () { b.style.transform = ''; });
+      });
+    })();
+  </script>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      document.querySelectorAll('.tags, .info-grid, .skill-table tbody').forEach(function (g) {
+        Array.prototype.forEach.call(g.children, function (el, i) { el.style.setProperty('--i', i); });
+      });
+      var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function decode(el) {
+        if (still || !el) return;
+        var t = el.textContent, c = '01#%&@$▓░ｱｲｳｴｵ', n = 0; el.setAttribute('aria-label', t);
+        var id = setInterval(function () {
+          el.textContent = t.split('').map(function (ch, i) { return i < n ? ch : c[Math.floor(Math.random() * c.length)]; }).join('');
+          n += .5; if (n > t.length) { el.textContent = t; clearInterval(id); }
+        }, 40);
+      }
+      var secs = document.querySelectorAll('.section');
+      if (!('IntersectionObserver' in window)) { secs.forEach(function (e) { e.classList.add('in'); }); return; }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); decode(e.target.querySelector('.section-title')); io.unobserve(e.target); } });
+      }, { threshold: 0.15 });
+      secs.forEach(function (e) { io.observe(e); });
+    })();
+  </script>
 </body>
 </html>
